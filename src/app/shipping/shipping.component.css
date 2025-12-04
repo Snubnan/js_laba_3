@@ -1,0 +1,29 @@
+.page-card {
+  max-width: 600px;
+  margin: 2rem auto;
+}
+
+.shipping-list {
+  margin-top: 0.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.shipping-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.6rem 0.75rem;
+  border-radius: 8px;
+  background: #ffffff;
+  border: 1px solid rgba(148, 163, 184, 0.35);
+}
+
+.shipping-item .type {
+  font-size: 0.95rem;
+}
+
+.shipping-item .price {
+  font-weight: 600;
+  color: #2e7d32;
+}

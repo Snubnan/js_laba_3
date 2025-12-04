@@ -1,0 +1,21 @@
+<div class="page page-card">
+  <h2>Login</h2>
+
+  <form [formGroup]="loginForm" (ngSubmit)="onSubmit()" class="form-vertical">
+    <label>
+      Username
+      <input type="text" formControlName="username" placeholder="Admin">
+    </label>
+
+    <label>
+      Password
+      <input type="password" formControlName="password" placeholder="12345">
+    </label>
+
+    <button type="submit">Log in</button>
+
+    <p class="error" *ngIf="errorMessage">
+      {{ errorMessage }}
+    </p>
+  </form>
+</div>

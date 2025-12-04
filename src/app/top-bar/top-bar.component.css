@@ -1,0 +1,80 @@
+.top-bar {
+  width: 980px;        
+  max-width: 100%;
+  padding: 0.75rem 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+
+
+.top-bar__inner {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 0.75rem 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;   
+  gap: 2rem;                 
+}
+
+.top-bar__left {
+  display: flex;
+  align-items: center;
+}
+
+.logo {
+  font-size: 1.25rem;
+  font-weight: 600;
+  text-decoration: none;
+  color: #fff;
+}
+
+.top-bar__nav {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+}
+
+.logo {
+  font-size: 1.25rem;
+  font-weight: 600;
+  text-decoration: none;
+  color: #fff;
+}
+
+.top-bar__nav {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+}
+
+.top-bar__nav a {
+  text-decoration: none;
+  color: #e3f2fd;
+  font-size: 0.95rem;
+  padding: 0.35rem 0.6rem;
+  border-radius: 999px;
+  transition: background 0.15s, color 0.15s;
+}
+
+.top-bar__nav a:hover {
+  background: rgba(255, 255, 255, 0.15);
+  color: #fff;
+}
+
+.top-bar__nav a.active {
+  background: #fff;
+  color: #1976d2;
+}
+
+.cart-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.material-icons {
+  font-size: 18px;
+}

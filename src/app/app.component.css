@@ -1,0 +1,19 @@
+:host {
+  display: block;
+  min-height: 100vh;
+  background: #f4f6fb;
+  color: #263238;
+}
+
+main {
+  max-width: 980px;
+  margin: 1.5rem auto 3rem;
+  padding: 0 1rem;
+}
+
+.topbar-wrapper {
+  width: 100%;
+  display: flex;
+  justify-content: center;  
+  background: linear-gradient(90deg, #1976d2, #2196f3);
+}

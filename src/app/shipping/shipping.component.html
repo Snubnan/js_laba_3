@@ -1,0 +1,10 @@
+<div class="page page-card">
+  <h2>Shipping prices</h2>
+
+  <div class="shipping-list">
+    <div class="shipping-item" *ngFor="let shipping of shippingCosts | async">
+      <div class="type">{{ shipping.type }}</div>
+      <div class="price">{{ shipping.price | currency:'USD':true }}</div>
+    </div>
+  </div>
+</div>

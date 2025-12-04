@@ -1,0 +1,45 @@
+<div class="cart-page page">
+  <h2>Cart</h2>
+
+  <div class="cart-layout">
+    <section class="cart-items">
+      <h3>Items</h3>
+
+      <ng-container *ngIf="items.length; else emptyCart">
+        <div class="cart-item" *ngFor="let item of items">
+          <div class="info">
+            <div class="name">{{ item.name }}</div>
+            <div class="price">{{ item.price | currency:'USD':true }}</div>
+          </div>
+        </div>
+      </ng-container>
+
+      <ng-template #emptyCart>
+        <p class="muted">Your cart is empty.</p>
+      </ng-template>
+
+      <a routerLink="/shipping" class="link-shipping">
+        View shipping prices
+      </a>
+    </section>
+
+    <section class="cart-checkout">
+      <h3>Checkout</h3>
+
+      <form [formGroup]="checkoutForm" (ngSubmit)="onSubmit()" class="form-vertical">
+        <label>
+          Name
+          <input type="text" formControlName="name">
+        </label>
+
+        <label>
+          Address
+          <input type="text" formControlName="address">
+        </label>
+
+        <button type="submit">Purchase</button>
+      </form>
+    </section>
+  </div>
+</div>
+

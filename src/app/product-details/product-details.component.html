@@ -1,0 +1,18 @@
+<h2>Product Details</h2>
+
+<div *ngIf="product" class="details-card">
+  <div class="details-header">
+    <h3>{{ product.name }}</h3>
+    <span class="price">{{ product.price | currency:'USD':true }}</span>
+  </div>
+
+  <div class="details-body">
+    <p>{{ product.description }}</p>
+  </div>
+
+  <div class="details-actions">
+    <button type="button" (click)="addToCart(product)">
+      Buy
+    </button>
+  </div>
+</div>

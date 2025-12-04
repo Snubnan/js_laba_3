@@ -1,0 +1,17 @@
+<header class="top-bar">
+  <div class="top-bar__inner">
+    <div class="top-bar__left">
+      <a routerLink="/" class="logo">My Store</a>
+    </div>
+
+    <nav class="top-bar__nav">
+      <a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }">Home</a>
+      <a routerLink="/news" routerLinkActive="active">News</a>
+      <a routerLink="/profile" routerLinkActive="active">Profile</a>
+      <a routerLink="/cart" routerLinkActive="active" class="cart-link">
+        <span class="material-icons">shopping_cart</span>
+        Cart
+      </a>
+    </nav>
+  </div>
+</header>
